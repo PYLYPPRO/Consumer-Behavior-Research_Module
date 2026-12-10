@@ -1,4 +1,4 @@
-These prototypes demonstrate advanced Market Research and behavioral analysis techniques relevant to educational services.
+These modules demonstrate advanced Market Research and behavioral analysis techniques relevant to educational services.
 
 1.Net Promoter Score (NPS) & Customer Satisfaction (CSAT)
 Method: Combined NPS and CSAT Score Calculation. 
